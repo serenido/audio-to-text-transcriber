@@ -1,0 +1,25 @@
+[
+  {
+    "status": "ok",
+    "url": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/samples/jfk.wav",
+    "fileName": "jfk.wav",
+    "text": "And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.",
+    "language": "en",
+    "languageConfidence": 0.94,
+    "durationSecs": 11,
+    "speechSecs": 10.9,
+    "wordCount": 22,
+    "chargedMinutes": 1,
+    "txtUrl": "https://api.apify.com/v2/key-value-stores/.../00001-jfk.txt",
+    "srtUrl": "https://api.apify.com/v2/key-value-stores/.../00001-jfk.srt",
+    "vttUrl": "https://api.apify.com/v2/key-value-stores/.../00001-jfk.vtt",
+    "segments": [
+      {
+        "start": 0.14,
+        "end": 10.94,
+        "text": "And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country."
+      }
+    ],
+    "fetchedAt": "2027-01-01T18:28:52+00:00"
+  }
+]
