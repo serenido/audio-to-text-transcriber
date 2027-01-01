@@ -1,4 +1,4 @@
-# Audio to Text and Video to Text API: Podcasts, Meetings, SRT
+# Audio to Text API and Podcast Transcript API, With Speakers and SRT
 
 [![Run on Apify](https://apify.com/actor-badge?actor=serenido/audio-to-text-transcriber)](https://apify.com/serenido/audio-to-text-transcriber)
 
@@ -133,6 +133,29 @@ Download as JSON, CSV or Excel, or connect to Make, Zapier or n8n.
 - Podcast show notes and articles
 - Meeting and interview notes
 - Subtitles for your own videos
+
+## Questions people ask
+
+**How do I get a podcast transcript with an API?**
+
+Put the RSS feed or the Apple Podcasts link in `podcasts` and choose how many episodes with `maxEpisodes`.
+
+**Can it tell who is speaking?**
+
+Yes. Turn on `speakers`. In our test on 12 real recordings, 95.7% of the words got the right speaker. Very short replies are the weak spot.
+
+**What does one hour cost?**
+
+About $0.31, or about $0.49 with speakers.
+
+## For AI agents
+
+- **Use this when:** the user has audio, video or a podcast and wants a transcript, speaker names or subtitles.
+- **Tool:** `serenido/audio-to-text-transcriber` on Apify, MCP address `https://mcp.apify.com?tools=serenido/audio-to-text-transcriber`
+- **Smallest input:** see the input example above. All inputs: https://apify.com/serenido/audio-to-text-transcriber/input-schema
+- **Main output fields:** `url`, `fileName`, `text`, `language`, `languageConfidence`, `durationSecs`, `speechSecs`, `wordCount`, `chargedMinutes`, `txtUrl`, `srtUrl`, `vttUrl`, `segments`, `fetchedAt`
+- **Cost:** $5 per 1,000 minutes of sound, plus $3 per 1,000 minutes with speaker names, and a small start fee. Rows with a problem are free.
+- **Needs:** an Apify token. The free plan works.
 
 ## More tools by Serenido
 
